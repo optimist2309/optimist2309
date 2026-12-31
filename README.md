@@ -30,7 +30,7 @@ Microsoft Certified: Azure Fundamentals (AZ-900)
  
 ## Say hello
  
-Ask me about Playwright, API testing or getting tests to run in CI. I'm a night owl, so late replies are normal. ⚡ Stay awesome!
+Ask me about Playwright, API testing or getting tests to run in CI. I'm a night owl, so late replies are normal.
 
 ## Reachout to me ....
 
